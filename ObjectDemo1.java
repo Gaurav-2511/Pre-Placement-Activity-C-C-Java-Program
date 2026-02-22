@@ -1,0 +1,25 @@
+class Marvellous
+{
+    public int i,j;
+
+    public Marvellous()
+    {
+        System.out.println("marvellous Constructor");
+    }
+    protected void finalize()
+    {
+        System.out.println("Inside finalize method");
+    }
+}
+//
+class ObjectDemo1
+{
+    public static void main(String Arg[])
+    {
+        Object obj = new Marvellous();
+        System.out.println(obj.hashCode());
+
+        obj = null;
+        System.gc();
+    }
+}
